@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:hive_flutter/hive_flutter.dart';
-
 import '../models/book.dart';
 import 'add_book_screen.dart';
 
@@ -19,7 +18,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
       context,
       MaterialPageRoute(builder: (_) => const AddBookScreen()),
     );
-    setState(() {}); // تحديث القائمة بعد الرجوع
+    setState(() {}); 
   }
 
   void _deleteBook(int index) {
